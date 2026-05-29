@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Ellie - Meu Portfólio</title>
+    
+    <style>
+        /* Configurações Gerais para o Layout */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            color: #000000;
+        }
+
+        /* Barra Lateral Esquerda (Menu Estilo Instagram) */
+        .barra-lateral {
+            width: 245px;
+            height: 100vh;
+            background-color: #ffffff;
+            border-right: 1px solid #dbdbdb;
+            padding: 40px 24px;
+            position: fixed;
+            left: 0;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-site {
+            font-size: 22px;
+            font-family: Georgia, serif;
+            font-weight: bold;
+            margin-bottom: 35px;
+            padding-left: 10px;
+        }
+
+        /* Container da Foto de Perfil Redonda */
+        .container-perfil {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+        /* Requisito: Imagem de perfil estilizada */
+        .foto-perfil {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #dbdbdb;
+            padding: 2px;
+            margin-bottom: 12px;
+        }
+
+        .username {
+            font-size: 14px;
+            font-weight: 600;
+            color: #262626;
+        }
+
+        /* Links de Navegação Simples */
+        .menu-navegacao {
+            list-style: none;
+        }
+
+        .menu-navegacao li {
+            margin-bottom: 8px;
+        }
+
+        .menu-navegacao a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #000000;
+            font-size: 16px;
+            padding: 12px;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+        }
+
+        .menu-navegacao a:hover {
+            background-color: #f2f2f2;
+        }
+
+        /* Conteúdo Principal na Direita (Onde ficam os requisitos do trabalho) */
+        .conteudo-principal {
+            margin-left: 245px;
+            padding: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cartao-perfil {
+            max-width: 600px;
+            width: 100%;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #dbdbdb;
+        }
+
+        /* Requisito: Cabeçalho Principal */
+        .cartao-perfil h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            color: #262626;
+        }
+
+        /* Requisito: Subtítulo */
+        .subtitulo {
+            font-size: 16px;
+            color: #737373;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        /* Requisito: Seção "Sobre mim" */
+        .secao-sobre {
+            margin-bottom: 25px;
+        }
+
+        .secao-sobre h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #262626;
+        }
+
+        .secao-sobre p {
+            font-size: 15px;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        /* Requisito: Lista de Interesses */
+        .secao-interesses {
+            margin-bottom: 30px;
+        }
+
+        .secao-interesses h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #262626;
+        }
+
+        .lista-interesses {
+            padding-left: 20px;
+            color: #4a4a4a;
+            font-size: 15px;
+        }
+
+        .lista-interesses li {
+            margin-bottom: 6px;
+        }
+
+        /* Requisito: Link Externo (Botão) */
+        .link-externo {
+            display: inline-block;
+            background-color: #0095f6;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background-color 0.2s;
+        }
+
+        .link-externo:hover {
+            background-color: #1877f2;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="barra-lateral">
+        <div class="logo-site">EllieNet</div>
+        
+        <div class="container-perfil">
+            <img src="https://i.redd.it/ze1o2ndx9n241.jpg" alt="Foto de perfil da Ellie" class="foto-perfil">
+            <span class="username">@ellie_official</span>
+        </div>
+        
+        <nav>
+            <ul class="menu-navegacao">
+                <li><a href="#">🏠 Início</a></li>
+                <li><a href="#">🔍 Pesquisa</a></li>
+                <li><a href="#">🧭 Explorar</a></li>
+                <li><a href="#">👤 Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        
+        <div class="cartao-perfil">
+            <h1>Ellie Williams</h1>
+            
+            <p class="subtitulo">Sobrevivente e Especialista em Alvos 🏹</p>
+            
+            <section class="secao-sobre">
+                <h3>Sobre mim</h3>
+                <p>Olá! Meu nome é Ellie. Cresci em um mundo pós-apocalíptico bastante desafiador, o que me forçou a aprender a me defender desde muito cedo. Sou corajosa, leal aos meus amigos e procuro focar naquilo que realmente importa para construir um futuro melhor.</p>
+            </section>
+
+            <section class="secao-interesses">
+                <h3>Interesses e Hobbies</h3>
+                <ul class="lista-interesses">
+                    <li>🎸 Tocar violão e ouvir músicas antigas.</li>
+                    <li>🎨 Desenhar e fazer esboços no meu diário de viagem.</li>
+                    <li>🎯 Treinar pontaria com arco e flecha.</li>
+                    <li>📚 Ler histórias em quadrinhos de ficção científica.</li>
+                </ul>
+            </section>
+
+            <a href="https://www.playstation.com" target="_blank" class="link-externo">Visitar Site Oficial</a>
+        </div>
+
+    </main>
+
+</body>
+</html>
